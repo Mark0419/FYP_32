@@ -1,0 +1,190 @@
+#@ # 
+#@ # Running fc_shell Version W-2024.09-SP3 for linux64 -- Jan 16, 2025
+#@ # Date:   Mon Jun  1 01:20:15 2026
+#@ # Run by: user18@vecad-svr1
+#@ 
+
+set DESIGN_NAME "legacy_spi_controller"
+set TOP_MODULE  "ahb_spi_legacy"
+# Safely force the 32nm path
+if {[info exists ::env(SAED32_PATH)]} {
+    set SAED_PATH $::env(SAED32_PATH)
+} else {
+    set SAED_PATH "/data/synopsys/lib/saed32nm"
+}
+set NETLIST_FILE "outputs/${DESIGN_NAME}_mapped.v"
+set DDC_FILE     "outputs/${DESIGN_NAME}.ddc"
+set SDC_FILE     "dc_constraints.sdc"
+set search_path ". $SAED_PATH/lib/stdcell_rvt/db_nldm $SAED_PATH/lib/stdcell_rvt/ndm"
+set target_library "saed32rvt_tt1p05v25c.db"
+set link_library "* $target_library"
+set tech_file        "$SAED_PATH/lib/tech/milkyway/saed32nm_1p9m_mw.tf"
+set physical_library "$SAED_PATH/lib/stdcell_rvt/ndm/saed32rvt_c.ndm"
+# 32nm requires the mapping file for parasitic extraction!
+set tlup_max "$SAED_PATH/lib/tech/star_rc/saed32nm_1p9m_Cmax.tluplus"
+set tlup_min "$SAED_PATH/lib/tech/star_rc/saed32nm_1p9m_Cmin.tluplus"
+set tlu_map  "$SAED_PATH/lib/tech/star_rc/saed32nm_tf_itf_tluplus.map"
+close_lib -all
+file delete -force ${DESIGN_NAME}_mcmm.nlib
+create_lib ${DESIGN_NAME}_mcmm.nlib -technology $tech_file -ref_libs $physical_library
+if {[file exists $DDC_FILE] && ![catch {read_ddc $DDC_FILE} ddc_msg]} {
+    puts "INFO: Imported DC DDC database: $DDC_FILE"
+} else {
+    if {[info exists ddc_msg]} {
+        puts "INFO: DDC import unavailable or failed: $ddc_msg"
+    }
+    set fp [open $NETLIST_FILE r]
+    set netlist_text [read $fp]
+    close $fp
+    if {[regexp {\*\*SEQGEN\*\*} $netlist_text]} {
+        error "Mapped Verilog contains **SEQGEN** unresolved sequential cells. Re-run run_dc.tcl after the RTL/DC script updates before running Fusion Compiler."
+    }
+    puts "INFO: Falling back to mapped Verilog import: $NETLIST_FILE"
+    read_verilog $NETLIST_FILE
+}
+link_block
+current_block $TOP_MODULE
+# Apply the mapping file to the parasitic reader (Fusion Compiler syntax)
+read_parasitic_tech -tlup $tlup_max -layermap $tlu_map -name max_tlup
+read_parasitic_tech -tlup $tlup_min -layermap $tlu_map -name min_tlup
+create_mode func_mode
+create_corner ss_corner
+create_corner ff_corner
+set_parasitic_parameters -corner ss_corner -early_spec max_tlup -late_spec max_tlup
+set_parasitic_parameters -corner ff_corner -early_spec min_tlup -late_spec min_tlup
+create_scenario -name func_ss -mode func_mode -corner ss_corner
+create_scenario -name func_ff -mode func_mode -corner ff_corner
+current_mode func_mode
+read_sdc $SDC_FILE
+set_scenario_status func_ss -active true -setup true  -hold false -leakage_power true
+set_scenario_status func_ff -active true -setup false -hold true  -leakage_power false
+# =========================================================================
+# FLOORPLAN & POWER GRID: "Tiny Macro" Strategy with Pin Spreading
+# =========================================================================
+# 1. 2-micron halo to keep standard cells safely inside the boundary
+initialize_floorplan -core_utilization 0.40 -shape R -side_ratio {1.0 1.0} -core_offset {2.0 2.0 2.0 2.0}
+# 2. Restrict the router to M1-M5 (Prevents M8/M9/MRDL via DRCs on tiny blocks)
+set_ignored_layers -max_routing_layer M5
+# 3. High-Density Pin Placement: Spread pins across M2, M3, and M4 on-grid!
+set signal_ports [get_ports * -filter "name !~ VDD && name !~ VSS"]
+set_block_pin_constraints -allowed_layers {M2 M3 M4}
+place_pins -ports $signal_ports
+create_net -power VDD
+create_net -ground VSS
+connect_pg_net -net VDD [get_pins -hierarchical */VDD]
+connect_pg_net -net VSS [get_pins -hierarchical */VSS]
+remove_pg_strategies -all
+remove_pg_patterns -all
+# 4. Use M1 rails for power. No upper-metal mesh to eliminate off-grid DRCs.
+create_pg_std_cell_conn_pattern rail_pat -layers {M1}
+set_pg_strategy rail_strat -core -pattern {{name: rail_pat} {nets: {VDD VSS}}}
+compile_pg -strategies rail_strat
+check_pg_connectivity
+# =========================================================================
+place_opt
+config_flow
+redirect $::sh_dev_null { set_app_options -name opt.internal.current_block_utilization -value [report_utilization] }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+set_clock_tree_options -target_skew 0.1 -target_latency 0.5
+clock_opt
+config_flow
+config_flow -stage cfinal_opto_prelude
+route_group -all_clock_nets -reuse_existing_global_route true -stop_after_global_route true
+
+route_group -all_clock_nets -reuse_existing_global_route true -stop_after_global_route true
+redirect $::sh_dev_null { set_app_options -name opt.internal.current_block_utilization -value [report_utilization] }
+
+set_app_options -as_user_default -list {route.global.global_route_topology_style 1}
+route_group -all_clock_nets -reuse_existing_global_route true
+set_app_options -as_user_default -list {route.global.global_route_topology_style 0}
+
+
+redirect $::sh_dev_null { set_app_options -name opt.internal.current_block_utilization -value [report_utilization] }
+
+
+
+
+
+create_routing_rule _snps_autoNdr_power -spacings {M1 {0.100000} M2 {0.112000} M3 {0.112000} M4 {0.112000} M5 {0.112000} }  -spacing_weight_levels {M1 { medium } M2 { medium } M3 { medium } M4 { medium } M5 { medium } } -spacing_length_thresholds {M1 { 1.0 } M2 { 1.0 } M3 { 1.0 } M4 { 1.0 } M5 { 1.0 } }
+remove_routing_rules _snps_autoNdr_power
+route_auto
+route_opt
+config_flow
+config_flow -stage cfinal_opto_prelude
+current_scenario func_ss
+# Option A: Let the tool automatically fix the specified violating nets (Recommended)
+puts "INFO: Running automated ECO DRC fix for Max Capacitance..."
+fix_eco_drc -type max_capacitance -nets [get_nets -quiet {ropt_net_99 u_core/HFSNET_16}]
+fix_eco_timing -type drv
+size_cell [get_cells u_core/HFSINV_3504_34] "*/NBUFFX2_RVT"
+report_constraint
+report_constraint -all_violators -scenarios func_ss
+get_attribute [get_cells ropt_mt_inst_478] ref_name
+size_cell [get_cells ropt_mt_inst_478] "*/NBUFFX4_RVT"
+route_eco
+update_timing
+report_constraint -all_violators -scenarios func_ss
+create_stdcell_fillers -lib_cells [get_lib_cells */*FILL*]
+connect_pg_net -automatic
+if {[catch {route_detail -incremental true -initial_drc_from_input true} drc_msg]} {
+    puts "INFO: Incremental detail-route DRC cleanup is unavailable: $drc_msg"
+}
+if {[catch {route_opt -incremental true} route_opt_msg]} {
+    puts "INFO: Incremental route optimization is unavailable: $route_opt_msg"
+}
+file mkdir outputs_mcmm
+write_verilog -hierarchy all outputs_mcmm/${DESIGN_NAME}_final.v
+write_gds outputs_mcmm/${DESIGN_NAME}_final.gds
+write_sdc -output outputs_mcmm/${DESIGN_NAME}_final.sdc
+report_qor -scenarios [all_scenarios] > outputs_mcmm/${DESIGN_NAME}_mcmm_qor.rpt
+report_timing -scenario func_ss -delay_type max -max_paths 20 > outputs_mcmm/${DESIGN_NAME}_mcmm_setup.rpt
+report_timing -scenario func_ff -delay_type min -max_paths 20 > outputs_mcmm/${DESIGN_NAME}_mcmm_hold.rpt
+report_clock_qor -scenario func_ff > outputs_mcmm/${DESIGN_NAME}_mcmm_clock.rpt
+report_constraint -all_violators -scenarios [all_scenarios] > outputs_mcmm/${DESIGN_NAME}_mcmm_constraints.rpt
+check_routes > outputs_mcmm/${DESIGN_NAME}_mcmm_routes.rpt
+# Save the block so you can open it in the GUI later for thesis screenshots!
+save_block
+puts "============================================================"
+puts "MCMM PHYSICAL DESIGN COMPLETE: $DESIGN_NAME (32nm)"
+puts "============================================================"
+start_gui
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+win_set_filter -visible -class cell -filter {assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -visible -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -visible -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -visible -class placement_blockage -filter {wiring} -layer {0-82}
+win_set_filter -expand_cell_types {soft_macro  }
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage block_shielding topology_node topology_edge topology_repeater annotation_shape core_area die_area edit_group shape via terminal fill_cell metal_area metal_area_hole placement_blockage }
+win_set_filter -class cell -filter {array assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -class placement_blockage -filter {wiring} -layer {0-82}
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage topology_node topology_edge topology_repeater annotation_shape edit_group shape via metal_area metal_area_hole placement_blockage }
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {46.737 35.725}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {46.736 35.726}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {46.737 35.725}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {46.738 35.725}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.738 35.724}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.745 35.719}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.745 35.719}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.746 35.718}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.772 35.740}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.898 35.740}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.694 35.688}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {46.694 35.688}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {46.694 35.688}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {46.694 35.688}
+exit

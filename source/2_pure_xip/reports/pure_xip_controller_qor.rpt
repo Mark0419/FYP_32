@@ -1,0 +1,84 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : qor
+Design : ahb_wrapper
+Version: V-2023.12-SP2
+Date   : Mon Jun  1 00:00:32 2026
+****************************************
+
+
+  Timing Path Group 'HCLK'
+  -----------------------------------
+  Levels of Logic:               2.00
+  Critical Path Length:          0.33
+  Critical Path Slack:           1.17
+  Critical Path Clk Period:     20.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          1
+  Hierarchical Port Count:         79
+  Leaf Cell Count:                425
+  Buf/Inv Cell Count:              35
+  Buf Cell Count:                   7
+  Inv Cell Count:                  28
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:       283
+  Sequential Cell Count:          142
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      641.967750
+  Noncombinational Area:  1010.476562
+  Buf/Inv Area:             50.066369
+  Total Buffer Area:            14.23
+  Total Inverter Area:          35.83
+  Macro/Black Box Area:      0.000000
+  Net Area:                458.057621
+  -----------------------------------
+  Cell Area:              1652.444312
+  Design Area:            2110.501933
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           475
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: vecad-svr1
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.08
+  Logic Optimization:                  0.09
+  Mapping Optimization:                0.48
+  -----------------------------------------
+  Overall Compile Time:                4.77
+  Overall Compile Wall Clock Time:     5.15
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

@@ -1,0 +1,790 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 20
+        -report_by design
+Design : ahb_spi_legacy
+Version: W-2024.09-SP3
+Date   : Mon Jun  1 01:30:56 2026
+****************************************
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_31_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_1_58/Y (AO222X1_RVT)          0.06      1.07 r
+  u_spi_fsm/ctmTdsLR_2_59/Y (AO221X1_RVT)          0.05      1.12 r
+  u_spi_fsm/shift_tx_reg_31_/D (DFFARX1_RVT)       0.00      1.12 r
+  data arrival time                                          1.12
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_31_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.12
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.38
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_27_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_1_56/Y (AO222X1_RVT)          0.06      1.07 r
+  u_spi_fsm/ctmTdsLR_2_57/Y (AO221X1_RVT)          0.05      1.12 r
+  u_spi_fsm/shift_tx_reg_27_/D (DFFARX1_RVT)       0.00      1.12 r
+  data arrival time                                          1.12
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_27_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.12
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.39
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_15_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_2_408/Y (AOI222X1_RVT)        0.09      1.06 f
+  u_spi_fsm/ctmTdsLR_1_407/Y (NAND2X0_RVT)         0.03      1.09 r
+  u_spi_fsm/shift_tx_reg_15_/D (DFFARX1_RVT)       0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_15_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.41
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_11_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_2_405/Y (AOI222X1_RVT)        0.10      1.06 f
+  u_spi_fsm/ctmTdsLR_1_404/Y (NAND2X0_RVT)         0.03      1.09 r
+  u_spi_fsm/shift_tx_reg_11_/D (DFFARX1_RVT)       0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_11_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_19_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_2_411/Y (AOI222X1_RVT)        0.09      1.06 f
+  u_spi_fsm/ctmTdsLR_1_410/Y (NAND2X0_RVT)         0.03      1.09 r
+  u_spi_fsm/shift_tx_reg_19_/D (DFFARX1_RVT)       0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.54     20.54
+  u_spi_fsm/shift_tx_reg_19_/CLK (DFFARX1_RVT)     0.00     20.54 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_23_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_2_414/Y (AOI222X1_RVT)        0.09      1.06 f
+  u_spi_fsm/ctmTdsLR_1_413/Y (NAND2X0_RVT)         0.03      1.09 r
+  u_spi_fsm/shift_tx_reg_23_/D (DFFARX1_RVT)       0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_23_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_30_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_3_350/Y (AO22X1_RVT)          0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_2_349/Y (AO221X1_RVT)         0.05      1.06 r
+  u_spi_fsm/ctmTdsLR_1_348/Y (AO21X1_RVT)          0.03      1.09 r
+  u_spi_fsm/shift_tx_reg_30_/D (DFFARX1_RVT)       0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_30_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_2_399/Y (AOI222X1_RVT)        0.09      1.06 f
+  u_spi_fsm/ctmTdsLR_1_398/Y (NAND2X0_RVT)         0.03      1.09 r
+  u_spi_fsm/shift_tx_reg_3_/D (DFFARX1_RVT)        0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_3_/CLK (DFFARX1_RVT)      0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_7_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_2_402/Y (AOI222X1_RVT)        0.09      1.06 f
+  u_spi_fsm/ctmTdsLR_1_401/Y (NAND2X0_RVT)         0.02      1.09 r
+  u_spi_fsm/shift_tx_reg_7_/D (DFFARX1_RVT)        0.00      1.09 r
+  data arrival time                                          1.09
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_7_/CLK (DFFARX1_RVT)      0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.09
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_29_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_1_90/Y (AO222X1_RVT)          0.06      1.03 r
+  u_spi_fsm/ctmTdsLR_2_91/Y (AO221X1_RVT)          0.05      1.08 r
+  u_spi_fsm/shift_tx_reg_29_/D (DFFARX1_RVT)       0.00      1.08 r
+  data arrival time                                          1.08
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_29_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.08
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.42
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_26_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_3_355/Y (AO22X1_RVT)          0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_2_354/Y (AO221X1_RVT)         0.05      1.05 r
+  u_spi_fsm/ctmTdsLR_1_353/Y (AO21X1_RVT)          0.03      1.08 r
+  u_spi_fsm/shift_tx_reg_26_/D (DFFARX1_RVT)       0.00      1.08 r
+  data arrival time                                          1.08
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.54     20.54
+  u_spi_fsm/shift_tx_reg_26_/CLK (DFFARX1_RVT)     0.00     20.54 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.08
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.43
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_24_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_1_71/Y (AO222X1_RVT)          0.06      1.03 r
+  u_spi_fsm/ctmTdsLR_2_72/Y (AO221X1_RVT)          0.05      1.07 r
+  u_spi_fsm/shift_tx_reg_24_/D (DFFARX1_RVT)       0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_24_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.43
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_22_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_3_418/Y (NAND2X0_RVT)         0.02      1.03 f
+  u_spi_fsm/ctmTdsLR_1_416/Y (NAND2X0_RVT)         0.04      1.07 r
+  u_spi_fsm/shift_tx_reg_22_/D (DFFARX1_RVT)       0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_22_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.43
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_28_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_1_73/Y (AO222X1_RVT)          0.06      1.03 r
+  u_spi_fsm/ctmTdsLR_2_74/Y (AO221X1_RVT)          0.05      1.07 r
+  u_spi_fsm/shift_tx_reg_28_/D (DFFARX1_RVT)       0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_28_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.43
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_3_463/Y (NAND2X0_RVT)         0.02      1.03 f
+  u_spi_fsm/ctmTdsLR_1_461/Y (NAND2X0_RVT)         0.04      1.07 r
+  u_spi_fsm/shift_tx_reg_1_/D (DFFARX1_RVT)        0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_1_/CLK (DFFARX1_RVT)      0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.44
+
+
+
+  Startpoint: addr_reg_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: flash_addr_reg_reg_22_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  addr_reg_reg_0_/CLK (DFFARX1_RVT)                0.00      0.54 r
+  addr_reg_reg_0_/Q (DFFARX1_RVT)                  0.10      0.64 f
+  U152/Y (NOR4X1_RVT)                              0.06      0.70 r
+  U153/Y (NAND4X0_RVT)                             0.04      0.74 f
+  U209/Y (INVX0_RVT)                               0.03      0.77 r
+  ctmTdsLR_2_369/Y (NAND2X0_RVT)                   0.02      0.79 f
+  ctmTdsLR_1_368/Y (INVX0_RVT)                     0.03      0.82 r
+  ctmTdsLR_1_390/Y (NAND3X0_RVT)                   0.06      0.89 f
+  HFSINV_3094_41/Y (INVX0_RVT)                     0.03      0.92 r
+  ropt_mt_inst_479/Y (NBUFFX4_RVT)                 0.05      0.97 r
+  ropt_mt_inst_478/Y (NBUFFX4_RVT)                 0.04      1.01 r
+  U270/Y (AO22X1_RVT)                              0.05      1.07 r
+  flash_addr_reg_reg_22_/D (DFFARX1_RVT)           0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  flash_addr_reg_reg_22_/CLK (DFFARX1_RVT)         0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.44
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_25_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 f
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.07      0.71 r
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.76 f
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.05      0.81 r
+  u_spi_fsm/ctmTdsLR_1_380/Y (NAND4X0_RVT)         0.11      0.92 f
+  u_spi_fsm/HFSINV_2183_32/Y (INVX8_RVT)           0.05      0.97 r
+  u_spi_fsm/ctmTdsLR_1_88/Y (AO222X1_RVT)          0.06      1.03 r
+  u_spi_fsm/ctmTdsLR_2_89/Y (AO221X1_RVT)          0.05      1.07 r
+  u_spi_fsm/shift_tx_reg_25_/D (DFFARX1_RVT)       0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.54     20.54
+  u_spi_fsm/shift_tx_reg_25_/CLK (DFFARX1_RVT)     0.00     20.54 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.44
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_14_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_3_427/Y (NAND2X0_RVT)         0.02      1.03 f
+  u_spi_fsm/ctmTdsLR_1_425/Y (NAND2X0_RVT)         0.03      1.07 r
+  u_spi_fsm/shift_tx_reg_14_/D (DFFARX1_RVT)       0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_14_/CLK (DFFARX1_RVT)     0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.44
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_2_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_3_457/Y (NAND2X0_RVT)         0.02      1.03 f
+  u_spi_fsm/ctmTdsLR_1_455/Y (NAND2X0_RVT)         0.04      1.07 r
+  u_spi_fsm/shift_tx_reg_2_/D (DFFARX1_RVT)        0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_2_/CLK (DFFARX1_RVT)      0.00     20.53 r
+  library setup time                              -0.03     20.50
+  data required time                                        20.50
+  ------------------------------------------------------------------------
+  data required time                                        20.50
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.44
+
+
+
+  Startpoint: u_spi_fsm/bit_cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_spi_fsm/shift_tx_reg_8_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.54      0.54
+
+  u_spi_fsm/bit_cnt_reg_3_/CLK (DFFARX1_RVT)       0.00      0.54 r
+  u_spi_fsm/bit_cnt_reg_3_/Q (DFFARX1_RVT)         0.10      0.64 r
+  u_spi_fsm/U14/Y (NOR4X1_RVT)                     0.08      0.72 f
+  u_spi_fsm/U15/Y (NAND2X0_RVT)                    0.05      0.77 r
+  u_spi_fsm/U16/Y (INVX0_RVT)                      0.04      0.82 f
+  u_spi_fsm/ctmTdsLR_3_97/Y (OA21X1_RVT)           0.05      0.87 f
+  u_spi_fsm/HFSINV_395_36/Y (INVX0_RVT)            0.04      0.90 r
+  u_spi_fsm/ctmTdsLR_1_396/Y (NAND2X0_RVT)         0.07      0.97 f
+  u_spi_fsm/ctmTdsLR_1_365/Y (INVX8_RVT)           0.04      1.01 r
+  u_spi_fsm/ctmTdsLR_3_460/Y (NAND2X0_RVT)         0.02      1.03 f
+  u_spi_fsm/ctmTdsLR_1_458/Y (NAND2X0_RVT)         0.03      1.07 r
+  u_spi_fsm/shift_tx_reg_8_/D (DFFARX1_RVT)        0.00      1.07 r
+  data arrival time                                          1.07
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.53     20.53
+  u_spi_fsm/shift_tx_reg_8_/CLK (DFFARX1_RVT)      0.00     20.53 r
+  library setup time                              -0.03     20.51
+  data required time                                        20.51
+  ------------------------------------------------------------------------
+  data required time                                        20.51
+  data arrival time                                         -1.07
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.44
+
+
+1

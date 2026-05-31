@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : ahb_wrapper
+Version: V-2023.12-SP2
+Date   : Mon Jun  1 00:00:32 2026
+****************************************
+
+Library(s) Used:
+
+    saed32rvt_tt1p05v25c (File: /data/synopsys/lib/saed32nm/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db)
+
+Number of ports:                          196
+Number of nets:                           554
+Number of cells:                          427
+Number of combinational cells:            283
+Number of sequential cells:               142
+Number of macros/black boxes:               0
+Number of buf/inv:                         35
+Number of references:                       7
+
+Combinational area:                641.967750
+Buf/Inv area:                       50.066369
+Noncombinational area:            1010.476562
+Macro/Black Box area:                0.000000
+Net Interconnect area:             458.057621
+
+Total cell area:                  1652.444312
+Total area:                       2110.501933
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -------------
+ahb_wrapper                       1652.4443    100.0  179.1715   476.7742  0.0000  ahb_wrapper
+u_core                             996.4986     60.3  462.7962   533.7024  0.0000  qspi_pure_xip
+--------------------------------  ---------  -------  --------  ---------  ------  -------------
+Total                                                 641.9678  1010.4766  0.0000
+
+1

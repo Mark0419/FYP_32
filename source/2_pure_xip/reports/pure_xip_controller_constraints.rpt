@@ -1,0 +1,19 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : ahb_wrapper
+Version: V-2023.12-SP2
+Date   : Mon Jun  1 00:00:32 2026
+****************************************
+
+
+   max_area
+
+                             Required        Actual
+   Design                      Area           Area           Slack
+   -----------------------------------------------------------------
+   ahb_wrapper                  0.00        2110.50       -2110.50  (VIOLATED)
+
+
+1

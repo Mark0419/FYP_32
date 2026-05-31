@@ -1,0 +1,703 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 20
+Design : ahb_wrapper
+Version: V-2023.12-SP2
+Date   : Mon Jun  1 00:00:32 2026
+****************************************
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_core/cnt_reg[0]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg[0]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_core/cnt_reg[0]/CLK (DFFARX1_RVT)      0.00       0.00 r
+  u_core/cnt_reg[0]/QN (DFFARX1_RVT)       0.08       0.08 f
+  u_core/U66/Y (AND2X1_RVT)                0.04       0.13 f
+  u_core/cnt_reg[0]/D (DFFARX1_RVT)        0.01       0.14 f
+  data arrival time                                   0.14
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  u_core/cnt_reg[0]/CLK (DFFARX1_RVT)      0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.14
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: u_core/cnt_reg[3]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_core/cnt_reg[3]/CLK (DFFARX1_RVT)      0.00       0.00 r
+  u_core/cnt_reg[3]/QN (DFFARX1_RVT)       0.08       0.08 f
+  u_core/U68/Y (OA221X1_RVT)               0.05       0.13 f
+  u_core/cnt_reg[3]/D (DFFARX1_RVT)        0.01       0.14 f
+  data arrival time                                   0.14
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  u_core/cnt_reg[3]/CLK (DFFARX1_RVT)      0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.14
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: u_core/cnt_reg[0]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg[1]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_core/cnt_reg[0]/CLK (DFFARX1_RVT)      0.00       0.00 r
+  u_core/cnt_reg[0]/QN (DFFARX1_RVT)       0.08       0.08 f
+  u_core/U67/Y (OA221X1_RVT)               0.06       0.14 f
+  u_core/cnt_reg[1]/D (DFFARX1_RVT)        0.01       0.15 f
+  data arrival time                                   0.15
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  u_core/cnt_reg[1]/CLK (DFFARX1_RVT)      0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.15
+  -----------------------------------------------------------
+  slack (MET)                                         0.05
+
+
+  Startpoint: u_core/cnt_reg[5]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg[5]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_core/cnt_reg[5]/CLK (DFFARX1_RVT)      0.00       0.00 r
+  u_core/cnt_reg[5]/QN (DFFARX1_RVT)       0.08       0.08 f
+  u_core/U69/Y (OA221X1_RVT)               0.06       0.14 f
+  u_core/cnt_reg[5]/D (DFFARX1_RVT)        0.01       0.15 f
+  data arrival time                                   0.15
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  u_core/cnt_reg[5]/CLK (DFFARX1_RVT)      0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.15
+  -----------------------------------------------------------
+  slack (MET)                                         0.05
+
+
+  Startpoint: a_reg_reg[30]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[30]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[30]/CLK (DFFARX1_RVT)          0.00       0.00 r
+  a_reg_reg[30]/Q (DFFARX1_RVT)            0.11       0.11 f
+  U85/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[30]/D (DFFARX1_RVT)            0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[30]/CLK (DFFARX1_RVT)          0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[27]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[27]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[27]/CLK (DFFARX1_RVT)          0.00       0.00 r
+  a_reg_reg[27]/Q (DFFARX1_RVT)            0.11       0.11 f
+  U88/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[27]/D (DFFARX1_RVT)            0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[27]/CLK (DFFARX1_RVT)          0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[31]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[31]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[31]/CLK (DFFARX1_RVT)          0.00       0.00 r
+  a_reg_reg[31]/Q (DFFARX1_RVT)            0.11       0.11 f
+  U84/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[31]/D (DFFARX1_RVT)            0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[31]/CLK (DFFARX1_RVT)          0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[29]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[29]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[29]/CLK (DFFARX1_RVT)          0.00       0.00 r
+  a_reg_reg[29]/Q (DFFARX1_RVT)            0.11       0.11 f
+  U86/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[29]/D (DFFARX1_RVT)            0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[29]/CLK (DFFARX1_RVT)          0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[26]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[26]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[26]/CLK (DFFARX1_RVT)          0.00       0.00 r
+  a_reg_reg[26]/Q (DFFARX1_RVT)            0.11       0.11 f
+  U89/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[26]/D (DFFARX1_RVT)            0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[26]/CLK (DFFARX1_RVT)          0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: u_core/rx_reg_reg[28]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg[28]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_core/rx_reg_reg[28]/CLK (DFFARX1_RVT)                 0.00       0.00 r
+  u_core/rx_reg_reg[28]/Q (DFFARX1_RVT)                   0.11       0.11 f
+  u_core/U81/Y (AO22X1_RVT)                               0.04       0.15 f
+  u_core/rx_reg_reg[28]/D (DFFARX1_RVT)                   0.01       0.16 f
+  data arrival time                                                  0.16
+
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  u_core/rx_reg_reg[28]/CLK (DFFARX1_RVT)                 0.00       0.10 r
+  library hold time                                       0.00       0.10
+  data required time                                                 0.10
+  --------------------------------------------------------------------------
+  data required time                                                 0.10
+  data arrival time                                                 -0.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.06
+
+
+  Startpoint: u_core/rx_reg_reg[31]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg[31]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_core/rx_reg_reg[31]/CLK (DFFARX1_RVT)                 0.00       0.00 r
+  u_core/rx_reg_reg[31]/Q (DFFARX1_RVT)                   0.11       0.11 f
+  u_core/U89/Y (AO22X1_RVT)                               0.04       0.15 f
+  u_core/rx_reg_reg[31]/D (DFFARX1_RVT)                   0.01       0.16 f
+  data arrival time                                                  0.16
+
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  u_core/rx_reg_reg[31]/CLK (DFFARX1_RVT)                 0.00       0.10 r
+  library hold time                                       0.00       0.10
+  data required time                                                 0.10
+  --------------------------------------------------------------------------
+  data required time                                                 0.10
+  data arrival time                                                 -0.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.06
+
+
+  Startpoint: u_core/rx_reg_reg[30]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg[30]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_core/rx_reg_reg[30]/CLK (DFFARX1_RVT)                 0.00       0.00 r
+  u_core/rx_reg_reg[30]/Q (DFFARX1_RVT)                   0.11       0.11 f
+  u_core/U97/Y (AO22X1_RVT)                               0.04       0.15 f
+  u_core/rx_reg_reg[30]/D (DFFARX1_RVT)                   0.01       0.16 f
+  data arrival time                                                  0.16
+
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  u_core/rx_reg_reg[30]/CLK (DFFARX1_RVT)                 0.00       0.10 r
+  library hold time                                       0.00       0.10
+  data required time                                                 0.10
+  --------------------------------------------------------------------------
+  data required time                                                 0.10
+  data arrival time                                                 -0.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.06
+
+
+  Startpoint: u_core/rx_reg_reg[29]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg[29]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+  qspi_pure_xip      8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_core/rx_reg_reg[29]/CLK (DFFARX1_RVT)                 0.00       0.00 r
+  u_core/rx_reg_reg[29]/Q (DFFARX1_RVT)                   0.11       0.11 f
+  u_core/U105/Y (AO22X1_RVT)                              0.04       0.15 f
+  u_core/rx_reg_reg[29]/D (DFFARX1_RVT)                   0.01       0.16 f
+  data arrival time                                                  0.16
+
+  clock HCLK (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  u_core/rx_reg_reg[29]/CLK (DFFARX1_RVT)                 0.00       0.10 r
+  library hold time                                       0.00       0.10
+  data required time                                                 0.10
+  --------------------------------------------------------------------------
+  data required time                                                 0.10
+  data arrival time                                                 -0.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.06
+
+
+  Startpoint: a_reg_reg[24]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[24]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[24]/CLK (DFFARX1_RVT)          0.00       0.00 r
+  a_reg_reg[24]/Q (DFFARX1_RVT)            0.11       0.11 f
+  U91/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[24]/D (DFFARX1_RVT)            0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[24]/CLK (DFFARX1_RVT)          0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[8]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[8]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[8]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  a_reg_reg[8]/Q (DFFARX1_RVT)             0.11       0.11 f
+  U107/Y (AO22X1_RVT)                      0.04       0.15 f
+  a_reg_reg[8]/D (DFFARX1_RVT)             0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[8]/CLK (DFFARX1_RVT)           0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[7]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[7]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[7]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  a_reg_reg[7]/Q (DFFARX1_RVT)             0.11       0.11 f
+  U108/Y (AO22X1_RVT)                      0.04       0.15 f
+  a_reg_reg[7]/D (DFFARX1_RVT)             0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[7]/CLK (DFFARX1_RVT)           0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[6]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[6]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[6]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  a_reg_reg[6]/Q (DFFARX1_RVT)             0.11       0.11 f
+  U109/Y (AO22X1_RVT)                      0.04       0.15 f
+  a_reg_reg[6]/D (DFFARX1_RVT)             0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[6]/CLK (DFFARX1_RVT)           0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[5]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[5]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[5]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  a_reg_reg[5]/Q (DFFARX1_RVT)             0.11       0.11 f
+  U110/Y (AO22X1_RVT)                      0.04       0.15 f
+  a_reg_reg[5]/D (DFFARX1_RVT)             0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[5]/CLK (DFFARX1_RVT)           0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[4]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[4]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[4]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  a_reg_reg[4]/Q (DFFARX1_RVT)             0.11       0.11 f
+  U111/Y (AO22X1_RVT)                      0.04       0.15 f
+  a_reg_reg[4]/D (DFFARX1_RVT)             0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[4]/CLK (DFFARX1_RVT)           0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: a_reg_reg[0]
+              (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg[0]
+            (rising edge-triggered flip-flop clocked by HCLK)
+  Path Group: HCLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  ahb_wrapper        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  a_reg_reg[0]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  a_reg_reg[0]/Q (DFFARX1_RVT)             0.11       0.11 f
+  U83/Y (AO22X1_RVT)                       0.04       0.15 f
+  a_reg_reg[0]/D (DFFARX1_RVT)             0.01       0.16 f
+  data arrival time                                   0.16
+
+  clock HCLK (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  a_reg_reg[0]/CLK (DFFARX1_RVT)           0.00       0.10 r
+  library hold time                        0.00       0.10
+  data required time                                  0.10
+  -----------------------------------------------------------
+  data required time                                  0.10
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+1

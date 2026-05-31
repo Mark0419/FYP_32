@@ -1,0 +1,671 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 20
+        -report_by design
+Design : ahb_wrapper
+Version: W-2024.09-SP3
+Date   : Mon Jun  1 01:44:34 2026
+****************************************
+
+  Startpoint: u_core/cnt_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/cnt_reg_1_/CLK (DFFARX1_RVT)              0.00      0.44 r
+  u_core/cnt_reg_1_/QN (DFFARX1_RVT)               0.07      0.51 f
+  u_core/U116/Y (OA221X1_RVT)                      0.04      0.55 f
+  u_core/cnt_reg_1_/D (DFFARX1_RVT)                0.00      0.55 f
+  data arrival time                                          0.55
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  u_core/cnt_reg_1_/CLK (DFFARX1_RVT)              0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.55
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: u_core/cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/cnt_reg_3_/CLK (DFFARX1_RVT)              0.00      0.44 r
+  u_core/cnt_reg_3_/QN (DFFARX1_RVT)               0.06      0.50 f
+  u_core/U117/Y (OA221X2_RVT)                      0.05      0.55 f
+  u_core/cnt_reg_3_/D (DFFARX1_RVT)                0.00      0.55 f
+  data arrival time                                          0.55
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  u_core/cnt_reg_3_/CLK (DFFARX1_RVT)              0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.55
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: u_core/cnt_reg_5_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_5_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/cnt_reg_5_/CLK (DFFARX1_RVT)              0.00      0.44 r
+  u_core/cnt_reg_5_/QN (DFFARX1_RVT)               0.07      0.51 f
+  u_core/U119/Y (OA221X1_RVT)                      0.05      0.56 f
+  u_core/cnt_reg_5_/D (DFFARX1_RVT)                0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  u_core/cnt_reg_5_/CLK (DFFARX1_RVT)              0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: u_core/rx_reg_reg_29_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg_29_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/rx_reg_reg_29_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  u_core/rx_reg_reg_29_/Q (DFFARX1_RVT)            0.09      0.54 f
+  u_core/U157/Y (AO22X1_RVT)                       0.03      0.56 f
+  u_core/rx_reg_reg_29_/D (DFFARX1_RVT)            0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  u_core/rx_reg_reg_29_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: u_core/rx_reg_reg_28_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg_28_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/rx_reg_reg_28_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  u_core/rx_reg_reg_28_/Q (DFFARX1_RVT)            0.09      0.54 f
+  u_core/U133/Y (AO22X1_RVT)                       0.03      0.56 f
+  u_core/rx_reg_reg_28_/D (DFFARX1_RVT)            0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  u_core/rx_reg_reg_28_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: u_core/rx_reg_reg_30_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg_30_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/rx_reg_reg_30_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  u_core/rx_reg_reg_30_/Q (DFFARX1_RVT)            0.09      0.54 f
+  u_core/U149/Y (AO22X1_RVT)                       0.03      0.57 f
+  u_core/rx_reg_reg_30_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  u_core/rx_reg_reg_30_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: u_core/rx_reg_reg_31_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/rx_reg_reg_31_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/rx_reg_reg_31_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  u_core/rx_reg_reg_31_/Q (DFFARX1_RVT)            0.09      0.54 f
+  u_core/U141/Y (AO22X1_RVT)                       0.03      0.57 f
+  u_core/rx_reg_reg_31_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  u_core/rx_reg_reg_31_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_31_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_31_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_31_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_31_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U220/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_31_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_31_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_15_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_15_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_15_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_15_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U239/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_15_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_15_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                               -0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_3_/CLK (DFFARX1_RVT)           0.00      0.44 r
+  ahb_rdata_reg_reg_3_/Q (DFFARX1_RVT)             0.09      0.53 f
+  U251/Y (AO22X1_RVT)                              0.03      0.56 f
+  ahb_rdata_reg_reg_3_/D (DFFARX1_RVT)             0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  ahb_rdata_reg_reg_3_/CLK (DFFARX1_RVT)           0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_2_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_2_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_2_/CLK (DFFARX1_RVT)           0.00      0.44 r
+  ahb_rdata_reg_reg_2_/Q (DFFARX1_RVT)             0.09      0.53 f
+  U252/Y (AO22X1_RVT)                              0.03      0.56 f
+  ahb_rdata_reg_reg_2_/D (DFFARX1_RVT)             0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  ahb_rdata_reg_reg_2_/CLK (DFFARX1_RVT)           0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.44 r
+  u_core/cnt_reg_0_/QN (DFFARX1_RVT)               0.07      0.51 f
+  u_core/U115/Y (AND2X4_RVT)                       0.05      0.56 f
+  u_core/cnt_reg_0_/D (DFFARX1_RVT)                0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_0_/CLK (DFFARX1_RVT)           0.00      0.44 r
+  ahb_rdata_reg_reg_0_/Q (DFFARX1_RVT)             0.09      0.53 f
+  U254/Y (AO22X1_RVT)                              0.03      0.56 f
+  ahb_rdata_reg_reg_0_/D (DFFARX1_RVT)             0.00      0.56 f
+  data arrival time                                          0.56
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  ahb_rdata_reg_reg_0_/CLK (DFFARX1_RVT)           0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_27_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_27_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_27_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_27_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U225/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_27_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_27_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_11_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_11_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_11_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_11_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U243/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_11_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_11_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                               -0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_14_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_14_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_14_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_14_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U240/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_14_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_14_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                               -0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_21_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_21_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_21_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_21_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U232/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_21_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_21_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                               -0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_26_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_26_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_26_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_26_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U226/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_26_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_26_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                               -0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: ahb_rdata_reg_reg_28_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: ahb_rdata_reg_reg_28_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  ahb_rdata_reg_reg_28_/CLK (DFFARX1_RVT)          0.00      0.44 r
+  ahb_rdata_reg_reg_28_/Q (DFFARX1_RVT)            0.09      0.54 f
+  U223/Y (AO22X1_RVT)                              0.03      0.57 f
+  ahb_rdata_reg_reg_28_/D (DFFARX1_RVT)            0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+  ahb_rdata_reg_reg_28_/CLK (DFFARX1_RVT)          0.00      0.46 r
+  clock uncertainty                                0.10      0.56
+  library hold time                                0.00      0.56
+  data required time                                         0.56
+  ------------------------------------------------------------------------
+  data required time                                         0.56
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: a_reg_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: a_reg_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+  Path Group: HCLK
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.44      0.44
+
+  a_reg_reg_3_/CLK (DFFARX1_RVT)                   0.00      0.44 r
+  a_reg_reg_3_/Q (DFFARX1_RVT)                     0.09      0.54 f
+  U214/Y (AO22X1_RVT)                              0.03      0.57 f
+  a_reg_reg_3_/D (DFFARX1_RVT)                     0.00      0.57 f
+  data arrival time                                          0.57
+
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.45      0.45
+  a_reg_reg_3_/CLK (DFFARX1_RVT)                   0.00      0.45 r
+  clock uncertainty                                0.10      0.55
+  library hold time                               -0.00      0.55
+  data required time                                         0.55
+  ------------------------------------------------------------------------
+  data required time                                         0.55
+  data arrival time                                         -0.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+1

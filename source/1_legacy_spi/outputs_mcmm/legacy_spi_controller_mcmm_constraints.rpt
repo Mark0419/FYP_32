@@ -1,0 +1,76 @@
+****************************************
+Report : constraint
+        -all_violators
+Design : ahb_spi_legacy
+Version: W-2024.09-SP3
+Date   : Mon Jun  1 01:30:56 2026
+****************************************
+
+   late_timing
+   -----------
+
+Warning: Scenario func_ff is not configured for setup analysis: skipping. (UIC-058)
+Endpoint                         Path Delay     Path Required       CRP    Slack Group    Scenario
+----------------------------------------------------------------------------------------------------------
+No paths.
+
+   early_timing
+   -----------
+
+Warning: Scenario func_ss is not configured for hold analysis: skipping. (UIC-058)
+Endpoint                         Path Delay     Path Required       CRP    Slack Group    Scenario
+----------------------------------------------------------------------------------------------------------
+No paths.
+
+   Mode: func_mode Corner: ff_corner
+   Scenario: func_ff
+   max_transition                                                              
+                             Required        Actual                            
+   Net                      Transition     Transition        Slack  Violation  
+  ---------------------------------------------------------------------------
+   aps_rename_1_                0.06           0.03           0.04  (MET)      
+
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func_mode Corner: ss_corner
+   Scenario: func_ss
+   max_transition                                                              
+                             Required        Actual                            
+   Net                      Transition     Transition        Slack  Violation  
+  ---------------------------------------------------------------------------
+   aps_rename_1_                0.06           0.03           0.04  (MET)      
+
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func_mode Corner: ff_corner
+   Scenario: func_ff
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+   Mode: func_mode Corner: ss_corner
+   Scenario: func_ss
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+
+   Mode: func_mode Corner: ff_corner
+   Scenario: func_ff
+  ---------------------------------------------------------------------------
+   Number of min_capacitance violation(s): 0
+
+  Mode: func_mode
+  Corner: ff_corner
+  Scenario: func_ff
+
+  ---------------------------------------------------------------------------
+   Number of min_pulse_width violation(s): 0
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+
+  ---------------------------------------------------------------------------
+   Number of min_pulse_width violation(s): 0
+   Total number of violation(s): 0
+1

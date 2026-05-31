@@ -1,0 +1,62 @@
+Information: Propagating switching activity (medium effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort medium
+Design : ahb_spi_legacy
+Version: V-2023.12-SP2
+Date   : Sun May 31 23:40:37 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32rvt_tt1p05v25c (File: /data/synopsys/lib/saed32nm/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db)
+
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+ahb_spi_legacy         8000              saed32rvt_tt1p05v25c
+spi_serializer_fsm     8000              saed32rvt_tt1p05v25c
+
+
+Global Operating Voltage = 1.05 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  84.5509 uW  (100%)
+  Net Switching Power  = 279.2686 nW    (0%)
+                         ---------
+Total Dynamic Power    =  84.8302 uW  (100%)
+
+Cell Leakage Power     = 190.3224 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network     84.3042        3.2232e-04        1.1332e+05           84.4178  (  30.68%)  i
+register       8.7967e-02        1.5100e-02        1.4361e+08          143.7169  (  52.23%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.1587            0.2638        4.6595e+07           47.0178  (  17.09%)
+--------------------------------------------------------------------------------------------------
+Total             84.5508 uW         0.2793 uW     1.9032e+08 pW       275.1525 uW
+1

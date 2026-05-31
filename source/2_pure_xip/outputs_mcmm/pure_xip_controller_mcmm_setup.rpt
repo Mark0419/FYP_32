@@ -1,0 +1,791 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 20
+        -report_by design
+Design : ahb_wrapper
+Version: W-2024.09-SP3
+Date   : Mon Jun  1 00:03:30 2026
+****************************************
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/U20 (rising clock gating-check end-point clocked by HCLK')
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/QN (DFFARX1_RVT)             0.07      0.53 f
+  u_core/copt_h_inst_955/Y (DELLN1X2_RVT)          0.12      0.64 f
+  u_core/U20/A4 (OA221X1_RVT)                      0.00      0.64 f
+  data arrival time                                          0.64
+
+  clock HCLK' (rise edge)                         10.00     10.00
+  clock network delay (propagated)                 0.48     10.48
+  u_core/U20/A5 (OA221X1_RVT)                      0.00     10.48 r
+  library setup time                              -0.00     10.48
+  data required time                                        10.48
+  ------------------------------------------------------------------------
+  data required time                                        10.48
+  data arrival time                                         -0.64
+  ------------------------------------------------------------------------
+  slack (MET)                                                9.83
+
+
+
+  Startpoint: u_core/state_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/U20 (rising clock gating-check end-point clocked by HCLK')
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_0_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_0_/Q (DFFARX1_RVT)              0.09      0.55 f
+  u_core/copt_gre_mt_inst_963/Y (NBUFFX2_RVT)      0.04      0.59 f
+  u_core/U10/Y (OA21X1_RVT)                        0.04      0.63 f
+  u_core/U20/A3 (OA221X1_RVT)                      0.00      0.63 f
+  data arrival time                                          0.63
+
+  clock HCLK' (rise edge)                         10.00     10.00
+  clock network delay (propagated)                 0.48     10.48
+  u_core/U20/A5 (OA221X1_RVT)                      0.00     10.48 r
+  library setup time                              -0.00     10.48
+  data required time                                        10.48
+  ------------------------------------------------------------------------
+  data required time                                        10.48
+  data arrival time                                         -0.63
+  ------------------------------------------------------------------------
+  slack (MET)                                                9.84
+
+
+
+  Startpoint: u_core/state_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/U20 (rising clock gating-check end-point clocked by HCLK')
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_0_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_0_/Q (DFFARX1_RVT)              0.09      0.55 f
+  u_core/copt_gre_mt_inst_963/Y (NBUFFX2_RVT)      0.04      0.59 f
+  u_core/U10/Y (OA21X1_RVT)                        0.04      0.63 f
+  u_core/U20/A1 (OA221X1_RVT)                      0.00      0.63 f
+  data arrival time                                          0.63
+
+  clock HCLK' (rise edge)                         10.00     10.00
+  clock network delay (propagated)                 0.48     10.48
+  u_core/U20/A5 (OA221X1_RVT)                      0.00     10.48 r
+  library setup time                              -0.00     10.48
+  data required time                                        10.48
+  ------------------------------------------------------------------------
+  data required time                                        10.48
+  data arrival time                                         -0.63
+  ------------------------------------------------------------------------
+  slack (MET)                                                9.84
+
+
+
+  Startpoint: u_core/state_reg_2_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/U20 (rising clock gating-check end-point clocked by HCLK')
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_2_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_2_/Q (DFFARX1_RVT)              0.11      0.57 f
+  u_core/copt_h_inst_956/Y (NBUFFX2_RVT)           0.03      0.60 f
+  u_core/U20/A2 (OA221X1_RVT)                      0.00      0.60 f
+  data arrival time                                          0.60
+
+  clock HCLK' (rise edge)                         10.00     10.00
+  clock network delay (propagated)                 0.48     10.48
+  u_core/U20/A5 (OA221X1_RVT)                      0.00     10.48 r
+  library setup time                              -0.00     10.48
+  data required time                                        10.48
+  ------------------------------------------------------------------------
+  data required time                                        10.48
+  data arrival time                                         -0.60
+  ------------------------------------------------------------------------
+  slack (MET)                                                9.88
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_28_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_2_928/Y (AOI222X1_RVT)           0.07      1.04 r
+  u_core/ctmTdsLR_1_927/Y (NAND2X0_RVT)            0.02      1.06 f
+  u_core/sreg_reg_28_/D (DFFARX1_RVT)              0.00      1.06 f
+  data arrival time                                          1.06
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_28_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.06
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.37
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_16_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_2_942/Y (AOI222X1_RVT)           0.07      1.04 r
+  u_core/ctmTdsLR_1_941/Y (NAND2X0_RVT)            0.02      1.06 f
+  u_core/sreg_reg_16_/D (DFFARX1_RVT)              0.00      1.06 f
+  data arrival time                                          1.06
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_16_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.06
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.37
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_20_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_2_945/Y (AOI222X1_RVT)           0.07      1.04 r
+  u_core/ctmTdsLR_1_944/Y (NAND2X0_RVT)            0.02      1.06 f
+  u_core/sreg_reg_20_/D (DFFARX1_RVT)              0.00      1.06 f
+  data arrival time                                          1.06
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_20_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.06
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.37
+
+
+
+  Startpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_4_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.46 r
+  u_core/cnt_reg_0_/Q (DFFARX1_RVT)                0.10      0.56 r
+  u_core/U30/Y (NAND3X0_RVT)                       0.07      0.63 f
+  u_core/U31/Y (NOR4X1_RVT)                        0.07      0.70 r
+  u_core/U11/Y (INVX0_RVT)                         0.03      0.73 f
+  u_core/ctmTdsLR_3_910/Y (NAND2X0_RVT)            0.03      0.76 r
+  u_core/ctmTdsLR_1_908/Y (NAND3X0_RVT)            0.04      0.80 f
+  u_core/ctmTdsLR_2_855/Y (NAND3X0_RVT)            0.03      0.83 r
+  u_core/ctmTdsLR_1_854/Y (INVX0_RVT)              0.02      0.85 f
+  u_core/U38/Y (OA21X1_RVT)                        0.04      0.90 f
+  u_core/U17/Y (INVX0_RVT)                         0.03      0.92 r
+  u_core/U55/Y (OA221X1_RVT)                       0.06      0.99 r
+  u_core/ctmTdsLR_2_880/Y (NAND3X0_RVT)            0.03      1.01 f
+  u_core/ctmTdsLR_1_879/Y (INVX0_RVT)              0.02      1.03 r
+  u_core/cnt_reg_4_/D (DFFARX1_RVT)                0.00      1.03 r
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.45     20.45
+  u_core/cnt_reg_4_/CLK (DFFARX1_RVT)              0.00     20.45 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_25_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_876/Y (NAND2X0_RVT)            0.04      1.01 r
+  u_core/ctmTdsLR_1_874/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_25_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_25_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.46 r
+  u_core/cnt_reg_0_/Q (DFFARX1_RVT)                0.10      0.56 r
+  u_core/U30/Y (NAND3X0_RVT)                       0.07      0.63 f
+  u_core/U31/Y (NOR4X1_RVT)                        0.07      0.70 r
+  u_core/U11/Y (INVX0_RVT)                         0.03      0.73 f
+  u_core/ctmTdsLR_3_910/Y (NAND2X0_RVT)            0.03      0.76 r
+  u_core/ctmTdsLR_1_908/Y (NAND3X0_RVT)            0.04      0.80 f
+  u_core/ctmTdsLR_2_855/Y (NAND3X0_RVT)            0.03      0.83 r
+  u_core/ctmTdsLR_1_854/Y (INVX0_RVT)              0.02      0.85 f
+  u_core/U38/Y (OA21X1_RVT)                        0.04      0.90 f
+  u_core/U17/Y (INVX0_RVT)                         0.03      0.92 r
+  u_core/U55/Y (OA221X1_RVT)                       0.06      0.99 r
+  u_core/U67/Y (OA221X1_RVT)                       0.04      1.03 r
+  u_core/cnt_reg_1_/D (DFFARX1_RVT)                0.00      1.03 r
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.45     20.45
+  u_core/cnt_reg_1_/CLK (DFFARX1_RVT)              0.00     20.45 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_3_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.46 r
+  u_core/cnt_reg_0_/Q (DFFARX1_RVT)                0.10      0.56 r
+  u_core/U30/Y (NAND3X0_RVT)                       0.07      0.63 f
+  u_core/U31/Y (NOR4X1_RVT)                        0.07      0.70 r
+  u_core/U11/Y (INVX0_RVT)                         0.03      0.73 f
+  u_core/ctmTdsLR_3_910/Y (NAND2X0_RVT)            0.03      0.76 r
+  u_core/ctmTdsLR_1_908/Y (NAND3X0_RVT)            0.04      0.80 f
+  u_core/ctmTdsLR_2_855/Y (NAND3X0_RVT)            0.03      0.83 r
+  u_core/ctmTdsLR_1_854/Y (INVX0_RVT)              0.02      0.85 f
+  u_core/U38/Y (OA21X1_RVT)                        0.04      0.90 f
+  u_core/U17/Y (INVX0_RVT)                         0.03      0.92 r
+  u_core/U55/Y (OA221X1_RVT)                       0.06      0.99 r
+  u_core/U68/Y (OA221X1_RVT)                       0.04      1.03 r
+  u_core/cnt_reg_3_/D (DFFARX1_RVT)                0.00      1.03 r
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.45     20.45
+  u_core/cnt_reg_3_/CLK (DFFARX1_RVT)              0.00     20.45 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_19_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_916/Y (NAND2X0_RVT)            0.04      1.01 r
+  u_core/ctmTdsLR_1_914/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_19_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_19_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_18_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_892/Y (NAND2X0_RVT)            0.03      1.01 r
+  u_core/ctmTdsLR_1_890/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_18_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_18_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_5_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.46 r
+  u_core/cnt_reg_0_/Q (DFFARX1_RVT)                0.10      0.56 r
+  u_core/U30/Y (NAND3X0_RVT)                       0.07      0.63 f
+  u_core/U31/Y (NOR4X1_RVT)                        0.07      0.70 r
+  u_core/U11/Y (INVX0_RVT)                         0.03      0.73 f
+  u_core/ctmTdsLR_3_910/Y (NAND2X0_RVT)            0.03      0.76 r
+  u_core/ctmTdsLR_1_908/Y (NAND3X0_RVT)            0.04      0.80 f
+  u_core/ctmTdsLR_2_855/Y (NAND3X0_RVT)            0.03      0.83 r
+  u_core/ctmTdsLR_1_854/Y (INVX0_RVT)              0.02      0.85 f
+  u_core/U38/Y (OA21X1_RVT)                        0.04      0.90 f
+  u_core/U17/Y (INVX0_RVT)                         0.03      0.92 r
+  u_core/U55/Y (OA221X1_RVT)                       0.06      0.99 r
+  u_core/U69/Y (OA221X1_RVT)                       0.04      1.02 r
+  u_core/cnt_reg_5_/D (DFFARX1_RVT)                0.00      1.02 r
+  data arrival time                                          1.02
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.45     20.45
+  u_core/cnt_reg_5_/CLK (DFFARX1_RVT)              0.00     20.45 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.02
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_21_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_873/Y (NAND2X0_RVT)            0.04      1.01 r
+  u_core/ctmTdsLR_1_871/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_21_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_21_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/cnt_reg_0_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/cnt_reg_2_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/cnt_reg_0_/CLK (DFFARX1_RVT)              0.00      0.46 r
+  u_core/cnt_reg_0_/Q (DFFARX1_RVT)                0.10      0.56 r
+  u_core/U30/Y (NAND3X0_RVT)                       0.07      0.63 f
+  u_core/U31/Y (NOR4X1_RVT)                        0.07      0.70 r
+  u_core/U11/Y (INVX0_RVT)                         0.03      0.73 f
+  u_core/ctmTdsLR_3_910/Y (NAND2X0_RVT)            0.03      0.76 r
+  u_core/ctmTdsLR_1_908/Y (NAND3X0_RVT)            0.04      0.80 f
+  u_core/ctmTdsLR_2_855/Y (NAND3X0_RVT)            0.03      0.83 r
+  u_core/ctmTdsLR_1_854/Y (INVX0_RVT)              0.02      0.85 f
+  u_core/U38/Y (OA21X1_RVT)                        0.04      0.90 f
+  u_core/U17/Y (INVX0_RVT)                         0.03      0.92 r
+  u_core/U55/Y (OA221X1_RVT)                       0.06      0.99 r
+  u_core/ctmTdsLR_1_338/Y (OA221X1_RVT)            0.04      1.02 r
+  u_core/cnt_reg_2_/D (DFFARX1_RVT)                0.00      1.02 r
+  data arrival time                                          1.02
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.45     20.45
+  u_core/cnt_reg_2_/CLK (DFFARX1_RVT)              0.00     20.45 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.02
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_17_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_870/Y (NAND2X0_RVT)            0.03      1.01 r
+  u_core/ctmTdsLR_1_868/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_17_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_17_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_15_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_913/Y (NAND2X0_RVT)            0.03      1.01 r
+  u_core/ctmTdsLR_1_911/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_15_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_15_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.40
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_22_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_895/Y (NAND2X0_RVT)            0.03      1.00 r
+  u_core/ctmTdsLR_1_893/Y (NAND2X0_RVT)            0.02      1.03 f
+  u_core/sreg_reg_22_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_22_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.03     20.43
+  data required time                                        20.43
+  ------------------------------------------------------------------------
+  data required time                                        20.43
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.41
+
+
+
+  Startpoint: u_core/state_reg_1_ (rising edge-triggered flip-flop clocked by HCLK)
+  Endpoint: u_core/sreg_reg_24_ (rising edge-triggered flip-flop clocked by HCLK)
+  Mode: func_mode
+  Corner: ss_corner
+  Scenario: func_ss
+  Path Group: HCLK
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock HCLK (rise edge)                           0.00      0.00
+  clock network delay (propagated)                 0.46      0.46
+
+  u_core/state_reg_1_/CLK (DFFARX1_RVT)            0.00      0.46 r
+  u_core/state_reg_1_/Q (DFFARX1_RVT)              0.10      0.57 f
+  u_core/U23/Y (NAND2X0_RVT)                       0.05      0.61 r
+  u_core/U106/Y (NAND2X0_RVT)                      0.07      0.68 f
+  u_core/U107/Y (INVX0_RVT)                        0.03      0.71 r
+  u_core/U108/Y (NAND3X0_RVT)                      0.06      0.78 f
+  u_core/HFSBUF_2307_16/Y (NBUFFX2_RVT)            0.06      0.83 f
+  u_core/ctmTdsLR_1_309/Y (OA221X2_RVT)            0.08      0.92 f
+  u_core/ZBUF_804_inst_357/Y (NBUFFX2_RVT)         0.06      0.97 f
+  u_core/ctmTdsLR_3_351/Y (AO221X1_RVT)            0.06      1.03 f
+  u_core/sreg_reg_24_/D (DFFARX1_RVT)              0.00      1.03 f
+  data arrival time                                          1.03
+
+  clock HCLK (rise edge)                          20.00     20.00
+  clock network delay (propagated)                 0.46     20.46
+  u_core/sreg_reg_24_/CLK (DFFARX1_RVT)            0.00     20.46 r
+  library setup time                              -0.02     20.44
+  data required time                                        20.44
+  ------------------------------------------------------------------------
+  data required time                                        20.44
+  data arrival time                                         -1.03
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.41
+
+
+1

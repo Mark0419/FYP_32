@@ -1,0 +1,19 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : ahb_spi_legacy
+Version: V-2023.12-SP2
+Date   : Sun May 31 23:40:37 2026
+****************************************
+
+
+   max_area
+
+                             Required        Actual
+   Design                      Area           Area           Slack
+   -----------------------------------------------------------------
+   ahb_spi_legacy               0.00        2430.49       -2430.49  (VIOLATED)
+
+
+1
