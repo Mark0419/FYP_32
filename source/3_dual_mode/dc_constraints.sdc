@@ -42,6 +42,5 @@ set_max_fanout 32 [current_design]
 set_max_transition 1.500 [current_design]
 set_max_area 0
 
-# Disable the false half-cycle hold checks on the SPI clock gating logic
-# Using -from register matches across technology nodes!
-set_false_path -hold -from [get_cells -hierarchical *state_reg*]
+# No broad state-register hold exception is applied. qspi_clk is a forwarded
+# protocol output, but internal reg-to-reg hold paths must remain visible.

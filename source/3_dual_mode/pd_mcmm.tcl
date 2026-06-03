@@ -123,11 +123,8 @@ current_scenario func_ss
 create_stdcell_fillers -lib_cells [get_lib_cells */*FILL*]
 connect_pg_net -automatic
 
-if {[catch {route_detail -incremental true -initial_drc_from_input true} drc_msg]} {
-    puts "INFO: Incremental detail-route DRC cleanup is unavailable: $drc_msg"
-}
-if {[catch {route_opt -incremental true} route_opt_msg]} {
-    puts "INFO: Incremental route optimization is unavailable: $route_opt_msg"
+if {[catch {check_routes} route_check_msg]} {
+    puts "INFO: Route clean-up check is unavailable: $route_check_msg"
 }
 
 file mkdir outputs_mcmm

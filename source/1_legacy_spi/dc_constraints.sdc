@@ -63,6 +63,6 @@ set_max_fanout 32 [current_design]
 set_max_transition 1.500 [current_design]
 set_max_area 0
 
-# Disable the false half-cycle hold checks on the SPI clock gating logic
-set_false_path -hold -to [get_pins  u_spi_fsm/U176/*]
+# No internal hold exception is applied here. The latest MCMM report resolves
+# hold without stale technology-specific gate names.
 
